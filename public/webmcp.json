@@ -1,0 +1,20 @@
+{
+  "name": "chinoiserie-luxe-bags-catalog",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "contact_about_item",
+      "description": "Start a manual inquiry about a handbag item code through the listed contact methods.",
+      "inputSchema": {
+        "type": "object",
+        "required": ["itemCode"],
+        "properties": {
+          "itemCode": {
+            "type": "string",
+            "description": "The public item code shown on the catalog."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "code": "TX-5",
+    "reason": "Material wording in the info image is partially unclear; review exact leather material wording before using it in paid ads or detailed product claims.",
+    "suggestedFields": ["Material"]
+  },
+  {
+    "code": "TX-11",
+    "reason": "Material wording in the info image is partially unclear; review exact leather material wording before using it in paid ads or detailed product claims.",
+    "suggestedFields": ["Material"]
+  },
+  {
+    "code": "WNA-1",
+    "reason": "The visible product info image does not show dimensions or weight.",
+    "suggestedFields": ["Dimensions", "Weight", "Color"]
+  },
+  {
+    "code": "WNA-2",
+    "reason": "The visible product info image does not show dimensions or weight.",
+    "suggestedFields": ["Dimensions", "Weight", "Color"]
+  },
+  {
+    "code": "WNA-3",
+    "reason": "The visible product info image does not show dimensions or weight.",
+    "suggestedFields": ["Dimensions", "Weight", "Color"]
+  },
+  {
+    "code": "WNA-4",
+    "reason": "The visible product info image does not show dimensions or weight.",
+    "suggestedFields": ["Dimensions", "Weight", "Color"]
+  }
+]

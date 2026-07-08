@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+dist/
+.astro/
+
+# Keep the site product assets under public/products.
+# Ignore the original root-level product folders to avoid uploading duplicates.
+/TX-* - 价格：*/
+/WNA-* - 价格：*/

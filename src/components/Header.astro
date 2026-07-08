@@ -1,0 +1,30 @@
+---
+import { siteConfig } from "../site.config";
+
+const navItems = [
+  { href: "/", label: "Home" },
+  { href: "/catalog", label: "Catalog" },
+  { href: "/how-to-order", label: "How to Order" },
+  { href: "/shipping-returns", label: "Shipping & Returns" },
+  { href: "/contact", label: "Contact" }
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-cacao/10 bg-pearl/92 backdrop-blur">
+  <div class="container-page flex min-h-16 items-center justify-between gap-4 py-3">
+    <a href="/" class="font-display text-xl font-semibold text-cacao sm:text-2xl" aria-label={`${siteConfig.siteName} home`}>
+      {siteConfig.siteName}
+    </a>
+    <nav class="hidden items-center gap-6 text-sm font-medium text-umber lg:flex" aria-label="Main navigation">
+      {navItems.map((item) => (
+        <a class="transition hover:text-cacao" href={item.href}>{item.label}</a>
+      ))}
+    </nav>
+    <a class="btn-primary hidden sm:inline-flex" href="/catalog">Browse Collection</a>
+  </div>
+  <nav class="container-page flex gap-4 overflow-x-auto border-t border-cacao/10 py-3 text-sm font-medium text-umber lg:hidden" aria-label="Mobile navigation">
+    {navItems.map((item) => (
+      <a class="shrink-0 transition hover:text-cacao" href={item.href}>{item.label}</a>
+    ))}
+  </nav>
+</header>

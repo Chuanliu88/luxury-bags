@@ -1,0 +1,16 @@
+# Chinoiserie Luxe Bags
+
+Chinoiserie Luxe Bags is an English manual-order product catalog for Chinese-inspired boutique handbags.
+
+Important URLs:
+
+- /
+- /catalog
+- /how-to-order
+- /shipping-returns
+- /contact
+
+Customers browse styles by item code, then contact the seller to confirm stock, shipping cost, and PayPal invoice details before payment.
+
+Contact: hello@example.com
+Sitemap: https://example.com/sitemap-index.xml
