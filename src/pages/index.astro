@@ -7,13 +7,8 @@ const allProducts = getProducts();
 const productsByCode = Object.fromEntries(allProducts.map((product) => [product.code, product]));
 const leatherProducts = allProducts.filter((product) => product.collection === "AFS");
 const fabricProducts = allProducts.filter((product) => product.collection !== "AFS");
-const heroProducts = [productsByCode["AFS-1"], productsByCode["TX-1"], productsByCode["TX-2"], productsByCode["WNA-3"]].filter(Boolean);
+const heroProducts = [productsByCode["TX-1"], productsByCode["TX-2"], productsByCode["WNA-3"], productsByCode["AFS-1"]].filter(Boolean);
 const styleCards = [
-  {
-    title: "AFS Leather Collection",
-    description: "Polished leather handbags, all priced at $99.",
-    product: productsByCode["AFS-1"] || leatherProducts[0]
-  },
   {
     title: "Silk & Brocade Bags",
     description: "Elegant brocade patterns for gifting and special occasions.",
@@ -33,6 +28,11 @@ const styleCards = [
     title: "Shoulder & Crossbody Bags",
     description: "Easy carrying styles with clear item codes for live shopping.",
     product: productsByCode["TX-3"] || fabricProducts[3]
+  },
+  {
+    title: "AFS Leather Collection",
+    description: "Polished leather handbags, all priced at $99.",
+    product: productsByCode["AFS-1"] || leatherProducts[0]
   }
 ];
 const liveShoppingPoints = [
@@ -134,23 +134,7 @@ const faqs = [
       <a class="btn-secondary" href="/catalog">View Full Catalog</a>
     </div>
 
-    <div class="mt-9 rounded-lg border border-gold/25 bg-white/82 p-5 shadow-sm sm:p-7">
-      <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
-        <div>
-          <p class="eyebrow">Leather Collection</p>
-          <h3 class="mt-2 font-display text-3xl font-semibold text-cacao">AFS Leather Bags</h3>
-          <p class="mt-2 text-sm leading-6 text-umber">Leather handbags, backpacks, totes, and wallets — all priced at $99.</p>
-        </div>
-        <a class="text-sm font-bold text-gold hover:text-cacao" href="/catalog#afs-leather">View AFS Collection</a>
-      </div>
-      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {leatherProducts.slice(0, 4).map((product) => (
-          <ProductCard product={product} />
-        ))}
-      </div>
-    </div>
-
-    <div class="mt-8 rounded-lg border border-cacao/10 bg-ivory/55 p-5 sm:p-7">
+    <div class="mt-9 rounded-lg border border-cacao/10 bg-ivory/55 p-5 sm:p-7">
       <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
         <div>
           <p class="eyebrow">Fabric Collections</p>
@@ -161,6 +145,22 @@ const faqs = [
       </div>
       <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {fabricProducts.slice(0, 4).map((product) => (
+          <ProductCard product={product} />
+        ))}
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-lg border border-gold/25 bg-white/82 p-5 shadow-sm sm:p-7">
+      <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Leather Collection</p>
+          <h3 class="mt-2 font-display text-3xl font-semibold text-cacao">AFS Leather Bags</h3>
+          <p class="mt-2 text-sm leading-6 text-umber">Leather handbags, backpacks, totes, and wallets — all priced at $99.</p>
+        </div>
+        <a class="text-sm font-bold text-gold hover:text-cacao" href="/catalog#afs-leather">View AFS Collection</a>
+      </div>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {leatherProducts.slice(0, 4).map((product) => (
           <ProductCard product={product} />
         ))}
       </div>
