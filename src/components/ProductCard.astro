@@ -10,6 +10,7 @@ const { product } = Astro.props;
 const alt = `${product.title} - Item ${product.code}`;
 const displayTitle = product.shortTitle || product.title || `Item ${product.code}`;
 const visibleTags = (product.styleTags || []).slice(0, 3);
+const isAfsLeather = product.collection === "AFS";
 ---
 
 <article
@@ -40,6 +41,12 @@ const visibleTags = (product.styleTags || []).slice(0, 3);
       <p class="rounded-full bg-blush px-3 py-1 text-xs font-bold text-cacao">Item {product.code}</p>
       <p class="text-base font-bold text-cacao">{formatUSD(product.priceUSD)}</p>
     </div>
+    <p class:list={[
+      "text-[11px] font-bold uppercase tracking-[0.14em]",
+      isAfsLeather ? "text-gold" : "text-umber/70"
+    ]}>
+      {isAfsLeather ? "AFS Leather Collection" : "Fabric Collection"}
+    </p>
     <h2 class="line-clamp-2 min-h-12 text-base font-semibold leading-6 text-cacao">{displayTitle}</h2>
     {visibleTags.length > 0 && (
       <div class="flex min-h-7 flex-wrap gap-2">

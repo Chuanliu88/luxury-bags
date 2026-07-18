@@ -7,7 +7,6 @@ const allProducts = getProducts();
 const productsByCode = Object.fromEntries(allProducts.map((product) => [product.code, product]));
 const leatherProducts = allProducts.filter((product) => product.collection === "AFS");
 const fabricProducts = allProducts.filter((product) => product.collection !== "AFS");
-const featuredProducts = [...leatherProducts.slice(0, 4), ...fabricProducts.slice(0, 4)];
 const heroProducts = [productsByCode["AFS-1"], productsByCode["TX-1"], productsByCode["TX-2"], productsByCode["WNA-3"]].filter(Boolean);
 const styleCards = [
   {
@@ -128,16 +127,43 @@ const faqs = [
   <section class="container-page py-14">
     <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
-        <p class="eyebrow">Featured Styles</p>
-        <h2 class="mt-3 font-display text-4xl font-semibold text-cacao">Leather and fabric collections</h2>
-        <p class="mt-3 max-w-2xl text-sm leading-6 text-umber">Explore the AFS leather collection alongside our Chinese-inspired fabric bags.</p>
+        <p class="eyebrow">Two Distinct Collections</p>
+        <h2 class="mt-3 font-display text-4xl font-semibold text-cacao">Choose by material</h2>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-umber">AFS styles are leather. Our TX and WNA collections focus on fabric and textile-led bags.</p>
       </div>
       <a class="btn-secondary" href="/catalog">View Full Catalog</a>
     </div>
-    <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {featuredProducts.slice(0, 8).map((product) => (
-        <ProductCard product={product} />
-      ))}
+
+    <div class="mt-9 rounded-lg border border-gold/25 bg-white/82 p-5 shadow-sm sm:p-7">
+      <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Leather Collection</p>
+          <h3 class="mt-2 font-display text-3xl font-semibold text-cacao">AFS Leather Bags</h3>
+          <p class="mt-2 text-sm leading-6 text-umber">Leather handbags, backpacks, totes, and wallets — all priced at $99.</p>
+        </div>
+        <a class="text-sm font-bold text-gold hover:text-cacao" href="/catalog#afs-leather">View AFS Collection</a>
+      </div>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {leatherProducts.slice(0, 4).map((product) => (
+          <ProductCard product={product} />
+        ))}
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-lg border border-cacao/10 bg-ivory/55 p-5 sm:p-7">
+      <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Fabric Collections</p>
+          <h3 class="mt-2 font-display text-3xl font-semibold text-cacao">TX & WNA Fabric Bags</h3>
+          <p class="mt-2 text-sm leading-6 text-umber">Chinese-inspired fabric, silk, brocade, jacquard, and embroidered styles.</p>
+        </div>
+        <a class="text-sm font-bold text-gold hover:text-cacao" href="/catalog#fabric-collections">View Fabric Collections</a>
+      </div>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {fabricProducts.slice(0, 4).map((product) => (
+          <ProductCard product={product} />
+        ))}
+      </div>
     </div>
   </section>
 

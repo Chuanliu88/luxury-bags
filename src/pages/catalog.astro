@@ -6,6 +6,8 @@ import { getCategories, getCollections, getProducts } from "../lib/products";
 const products = getProducts();
 const collections = getCollections();
 const categories = getCategories();
+const leatherProducts = products.filter((product) => product.collection === "AFS");
+const fabricProducts = products.filter((product) => product.collection !== "AFS");
 ---
 
 <BaseLayout title="Catalog | Chinoiserie Luxe Bags" description="Browse all Chinese-inspired boutique handbags by item code, collection prefix, and price. Manual order confirmation is required before payment.">
@@ -49,10 +51,38 @@ const categories = getCategories();
 
     <p class="mt-5 text-sm font-medium text-umber"><span id="catalog-count">{products.length}</span> styles shown</p>
 
-    <div id="catalog-grid" class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {products.map((product) => (
-        <ProductCard product={product} />
-      ))}
+    <div class="mt-7 grid gap-12">
+      <section id="afs-leather" data-catalog-section class="scroll-mt-24 rounded-lg border border-gold/25 bg-white/82 p-5 shadow-sm sm:p-7">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <p class="eyebrow">Leather Collection</p>
+            <h2 class="mt-2 font-display text-4xl font-semibold text-cacao">AFS Leather Bags</h2>
+            <p class="mt-3 max-w-2xl text-sm leading-6 text-umber">A separate collection of leather handbags, backpacks, totes, and wallets. Every AFS style is $99.</p>
+          </div>
+          <p class="text-sm font-semibold text-umber"><span data-section-count>{leatherProducts.length}</span> AFS styles</p>
+        </div>
+        <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {leatherProducts.map((product) => (
+            <ProductCard product={product} />
+          ))}
+        </div>
+      </section>
+
+      <section id="fabric-collections" data-catalog-section class="scroll-mt-24 rounded-lg border border-cacao/10 bg-ivory/55 p-5 sm:p-7">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <p class="eyebrow">Fabric Collections</p>
+            <h2 class="mt-2 font-display text-4xl font-semibold text-cacao">TX & WNA Fabric Bags</h2>
+            <p class="mt-3 max-w-2xl text-sm leading-6 text-umber">Our fabric and textile-led collections, including silk, brocade, jacquard, and embroidered styles.</p>
+          </div>
+          <p class="text-sm font-semibold text-umber"><span data-section-count>{fabricProducts.length}</span> fabric styles</p>
+        </div>
+        <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {fabricProducts.map((product) => (
+            <ProductCard product={product} />
+          ))}
+        </div>
+      </section>
     </div>
   </section>
 
@@ -62,6 +92,7 @@ const categories = getCategories();
     const categorySelect = document.querySelector("#catalog-category");
     const cards = Array.from(document.querySelectorAll(".product-card"));
     const count = document.querySelector("#catalog-count");
+    const sections = Array.from(document.querySelectorAll("[data-catalog-section]"));
 
     function applyCatalogFilters() {
       const query = searchInput instanceof HTMLInputElement ? searchInput.value.trim().toLowerCase() : "";
@@ -85,6 +116,14 @@ const categories = getCategories();
       });
 
       if (count) count.textContent = String(visibleCount);
+
+      sections.forEach((section) => {
+        const sectionCards = Array.from(section.querySelectorAll(".product-card"));
+        const sectionVisibleCount = sectionCards.filter((card) => !card.classList.contains("hidden")).length;
+        section.classList.toggle("hidden", sectionVisibleCount === 0);
+        const sectionCount = section.querySelector("[data-section-count]");
+        if (sectionCount) sectionCount.textContent = String(sectionVisibleCount);
+      });
     }
 
     searchInput?.addEventListener("input", applyCatalogFilters);
