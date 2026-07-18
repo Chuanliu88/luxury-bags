@@ -1,5 +1,770 @@
 [
   {
+    "code": "AFS-1",
+    "slug": "afs-1",
+    "title": "Cat Artwork Leather Backpack",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/2.webp",
+      "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/3.webp",
+      "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/4.webp",
+      "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/5.webp"
+    ],
+    "infoImage": "/products/AFS-1%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A warm brown leather backpack with a hand-painted cat motif, multiple exterior pockets, and a practical everyday shape.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Backpack",
+      "Cat Artwork"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Backpack"
+    },
+    "shortTitle": "Cat Leather Backpack"
+  },
+  {
+    "code": "AFS-2",
+    "slug": "afs-2",
+    "title": "Embossed Leather Top Handle Bag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/2.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/3.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/4.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/5.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/6.webp",
+      "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/7.webp"
+    ],
+    "infoImage": "/products/AFS-2%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A warm brown leather handbag with an embossed decorative flap, structured top handle, and detachable shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Top Handle",
+      "Embossed"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Embossed Top Handle Bag"
+  },
+  {
+    "code": "AFS-3",
+    "slug": "afs-3",
+    "title": "Mandala Embossed Leather Tote",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+    "images": [
+      "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp"
+    ],
+    "infoImage": "/products/AFS-3%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A structured brown leather tote featuring a circular embossed motif, rounded handles, and a detachable shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Tote",
+      "Embossed"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder"
+    },
+    "shortTitle": "Mandala Leather Tote"
+  },
+  {
+    "code": "AFS-4",
+    "slug": "afs-4",
+    "title": "Deer Embossed Leather Wallet",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/2.webp",
+      "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/3.webp",
+      "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/4.webp",
+      "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/5.webp"
+    ],
+    "infoImage": "/products/AFS-4%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A zip-around leather wallet with a colorful embossed deer and floral scene plus a convenient wrist strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Wallet",
+      "Deer Motif"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Wristlet / Handheld"
+    },
+    "shortTitle": "Deer Leather Wallet"
+  },
+  {
+    "code": "AFS-5",
+    "slug": "afs-5",
+    "title": "Classic Leather Crossbody Satchel",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp"
+    ],
+    "infoImage": "/products/AFS-5%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A classic brown leather satchel with an envelope flap, top handle, turn-lock closure, and shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Satchel",
+      "Crossbody"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Leather Crossbody Satchel"
+  },
+  {
+    "code": "AFS-6",
+    "slug": "afs-6",
+    "title": "Soft Leather Everyday Tote",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp"
+    ],
+    "infoImage": "/products/AFS-6%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A soft dark-brown leather tote with rounded handles and a detachable strap for practical everyday carrying.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Tote",
+      "Everyday"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder"
+    },
+    "shortTitle": "Soft Leather Tote"
+  },
+  {
+    "code": "AFS-7",
+    "slug": "afs-7",
+    "title": "Black Convertible Leather Backpack",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp"
+    ],
+    "infoImage": "/products/AFS-7%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A sleek black leather backpack with a clean flap-front shape and versatile straps for everyday use.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Backpack",
+      "Black"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Backpack / Shoulder"
+    },
+    "shortTitle": "Black Leather Backpack"
+  },
+  {
+    "code": "AFS-8",
+    "slug": "afs-8",
+    "title": "Bird and Leaves Embossed Leather Wallet",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp"
+    ],
+    "infoImage": "/products/AFS-8%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A zip-around leather wallet decorated with an embossed bird and leafy branch design in rich natural colors.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Wallet",
+      "Bird Motif"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld"
+    },
+    "shortTitle": "Bird Leather Wallet"
+  },
+  {
+    "code": "AFS-9",
+    "slug": "afs-9",
+    "title": "Multicolor Woven Leather Wallet",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp"
+    ],
+    "infoImage": "/products/AFS-9%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A zip-around leather wallet with a colorful woven surface and a compact rectangular profile.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Wallet",
+      "Woven"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld"
+    },
+    "shortTitle": "Woven Leather Wallet"
+  },
+  {
+    "code": "AFS-10",
+    "slug": "afs-10",
+    "title": "Deer Embossed Leather Wallet",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp"
+    ],
+    "infoImage": "/products/AFS-10%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A long leather wallet featuring an embossed deer and blossom landscape in warm vintage-inspired tones.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Wallet",
+      "Deer Motif"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld"
+    },
+    "shortTitle": "Deer Leather Wallet"
+  },
+  {
+    "code": "AFS-11",
+    "slug": "afs-11",
+    "title": "Burgundy Leather Doctor Bag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp",
+      "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(9).webp"
+    ],
+    "infoImage": "/products/AFS-11%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A burgundy leather doctor bag with a rounded frame shape, embossed accent panels, top handle, and shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Doctor Bag",
+      "Burgundy"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Burgundy Doctor Bag"
+  },
+  {
+    "code": "AFS-12",
+    "slug": "afs-12",
+    "title": "Floral Embossed Leather Top Handle Bag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp",
+      "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(9).webp"
+    ],
+    "infoImage": "/products/AFS-12%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A structured brown leather handbag with dark floral embossing, a rounded top handle, and detachable strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Top Handle",
+      "Floral"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Floral Top Handle Bag"
+  },
+  {
+    "code": "AFS-13",
+    "slug": "afs-13",
+    "title": "Floral Embossed Leather Handbag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(10).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(11).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(12).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(13).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(15).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(16).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(17).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(18).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(19).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(20).webp",
+      "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(21).webp"
+    ],
+    "infoImage": "/products/AFS-13%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A richly embossed leather handbag with floral artwork, a structured silhouette, top handle, and shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Handbag",
+      "Floral"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Floral Leather Handbag"
+  },
+  {
+    "code": "AFS-14",
+    "slug": "afs-14",
+    "title": "Peony Embossed Leather Tote",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp"
+    ],
+    "infoImage": "/products/AFS-14%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A warm brown leather tote with a large colorful peony motif, rounded handles, and a detachable shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Tote",
+      "Peony"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder"
+    },
+    "shortTitle": "Peony Leather Tote"
+  },
+  {
+    "code": "AFS-15",
+    "slug": "afs-15",
+    "title": "Mandala Embossed Leather Handbag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp"
+    ],
+    "infoImage": "/products/AFS-15%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A rounded leather handbag with an ornate circular embossed motif, top handle, and adjustable shoulder strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Handbag",
+      "Embossed"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Mandala Leather Handbag"
+  },
+  {
+    "code": "AFS-16",
+    "slug": "afs-16",
+    "title": "Girl Motif Leather Backpack",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(9).webp",
+      "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(10).webp"
+    ],
+    "infoImage": "/products/AFS-16%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A dark-brown leather backpack with a subtle embossed girl motif and multiple zippered compartments.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Backpack",
+      "Embossed"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Backpack"
+    },
+    "shortTitle": "Girl Motif Backpack"
+  },
+  {
+    "code": "AFS-17",
+    "slug": "afs-17",
+    "title": "Floral Embossed Leather Wallet",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp"
+    ],
+    "infoImage": "/products/AFS-17%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A long zip-around leather wallet with colorful embossed blossoms and a detachable wrist strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Wallet",
+      "Floral"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Wristlet / Handheld"
+    },
+    "shortTitle": "Floral Leather Wallet"
+  },
+  {
+    "code": "AFS-18",
+    "slug": "afs-18",
+    "title": "Burgundy Mandala Leather Handbag",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp",
+      "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(9).webp"
+    ],
+    "infoImage": "/products/AFS-18%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A compact burgundy leather handbag featuring a circular embossed motif, top handle, and detachable strap.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Handbag",
+      "Burgundy"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Handheld / Shoulder / Crossbody"
+    },
+    "shortTitle": "Burgundy Mandala Bag"
+  },
+  {
+    "code": "AFS-19",
+    "slug": "afs-19",
+    "title": "Multicolor Leather Everyday Backpack",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(3).webp",
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp"
+    ],
+    "infoImage": "/products/AFS-19%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A compact multicolor leather backpack with several zippered compartments and a practical everyday layout.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Backpack",
+      "Multicolor"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Backpack"
+    },
+    "shortTitle": "Multicolor Leather Backpack"
+  },
+  {
+    "code": "AFS-20",
+    "slug": "afs-20",
+    "title": "Vintage Leather Utility Backpack",
+    "collection": "AFS",
+    "priceUSD": 99,
+    "mainImage": "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+    "images": [
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/1.webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(1).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(2).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(4).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(5).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(6).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(7).webp",
+      "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BA%A7%E5%93%81%20(8).webp"
+    ],
+    "infoImage": "/products/AFS-20%20-%20%E4%BB%B7%E6%A0%BC%EF%BC%9A99/%E4%BF%A1%E6%81%AF%E5%9B%BE.png",
+    "description": "A roomy vintage-inspired leather backpack with a drawstring opening, flap closure, and multiple exterior pockets.",
+    "availabilityText": "Stock confirmation required",
+    "category": "Leather Bags",
+    "styleTags": [
+      "Leather",
+      "Backpack",
+      "Vintage"
+    ],
+    "highlights": [
+      "Leather construction",
+      "Part of the AFS collection",
+      "Priced at $99"
+    ],
+    "notes": [],
+    "needsReview": false,
+    "specs": {
+      "Material": "Leather",
+      "Carrying Style": "Backpack"
+    },
+    "shortTitle": "Leather Utility Backpack"
+  },
+  {
     "code": "TX-1",
     "slug": "tx-1",
     "title": "Deep Green Mulberry Silk Shoulder Bag",

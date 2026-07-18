@@ -162,25 +162,31 @@ for (const entry of entries) {
   const galleryFiles = files.filter(isDisplayImage).sort(naturalImageSort);
   const infoFile = files.find(isInfoImage);
   const mainFile = galleryFiles.find((file) => /^1\.(webp|png|jpe?g|avif)$/i.test(file)) || galleryFiles[0];
+  const isAfsLeatherCollection = parsed.collection === "AFS";
 
   const baseProduct = {
     code: parsed.code,
     slug: slugify(parsed.code),
-    title: `Chinese-Inspired Handbag ${parsed.code}`,
+    title: isAfsLeatherCollection
+      ? `Leather Handbag ${parsed.code}`
+      : `Chinese-Inspired Handbag ${parsed.code}`,
     collection: parsed.collection,
     priceUSD: parsed.priceUSD,
     mainImage: mainFile ? publicPath(entry.name, mainFile) : "",
     images: galleryFiles.map((file) => publicPath(entry.name, file)),
     infoImage: infoFile ? publicPath(entry.name, infoFile) : undefined,
-    description:
-      "A Chinese-inspired boutique handbag with refined details, suitable for gifting, weddings, dinners, and elegant everyday styling.",
+    description: isAfsLeatherCollection
+      ? "A leather handbag from the AFS collection with a polished boutique finish, suitable for daily styling, dinners, travel, and gifting."
+      : "A Chinese-inspired boutique handbag with refined details, suitable for gifting, weddings, dinners, and elegant everyday styling.",
     availabilityText: "Stock confirmation required",
-    category: "Chinese-Inspired Handbags",
-    styleTags: [],
-    highlights: [],
+    category: isAfsLeatherCollection ? "Leather Bags" : "Fabric Bags",
+    styleTags: isAfsLeatherCollection ? ["Leather", "AFS Collection"] : ["Fabric"],
+    highlights: isAfsLeatherCollection
+      ? ["Leather construction", "Part of the AFS collection", "Priced at $99"]
+      : [],
     notes: [],
     needsReview: false,
-    specs: {}
+    specs: isAfsLeatherCollection ? { Material: "Leather" } : {}
   };
 
   products.push(mergeProduct(baseProduct, overrides[parsed.code]));

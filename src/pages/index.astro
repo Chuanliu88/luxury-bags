@@ -1,36 +1,39 @@
 ---
 import ProductCard from "../components/ProductCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getFeaturedProducts } from "../lib/products";
+import { getProducts } from "../lib/products";
 
-const featuredProducts = getFeaturedProducts(12);
-const productsByCode = Object.fromEntries(featuredProducts.map((product) => [product.code, product]));
-const heroProducts = [productsByCode["TX-1"], productsByCode["TX-2"], productsByCode["TX-12"], productsByCode["WNA-3"]].filter(Boolean);
+const allProducts = getProducts();
+const productsByCode = Object.fromEntries(allProducts.map((product) => [product.code, product]));
+const leatherProducts = allProducts.filter((product) => product.collection === "AFS");
+const fabricProducts = allProducts.filter((product) => product.collection !== "AFS");
+const featuredProducts = [...leatherProducts.slice(0, 4), ...fabricProducts.slice(0, 4)];
+const heroProducts = [productsByCode["AFS-1"], productsByCode["TX-1"], productsByCode["TX-2"], productsByCode["WNA-3"]].filter(Boolean);
 const styleCards = [
+  {
+    title: "AFS Leather Collection",
+    description: "Polished leather handbags, all priced at $99.",
+    product: productsByCode["AFS-1"] || leatherProducts[0]
+  },
   {
     title: "Silk & Brocade Bags",
     description: "Elegant brocade patterns for gifting and special occasions.",
-    product: productsByCode["TX-12"] || featuredProducts[0]
+    product: productsByCode["TX-12"] || fabricProducts[0]
   },
   {
     title: "Embroidered Bags",
     description: "Soft floral embroidery for refined dinners and polished outfits.",
-    product: productsByCode["TX-2"] || featuredProducts[1]
+    product: productsByCode["TX-2"] || fabricProducts[1]
   },
   {
     title: "Wedding & Evening Bags",
     description: "Compact occasion pieces for weddings, dinners, and celebrations.",
-    product: productsByCode["TX-6"] || featuredProducts[2]
+    product: productsByCode["TX-6"] || fabricProducts[2]
   },
   {
     title: "Shoulder & Crossbody Bags",
     description: "Easy carrying styles with clear item codes for live shopping.",
-    product: productsByCode["TX-3"] || featuredProducts[3]
-  },
-  {
-    title: "Gift Bags",
-    description: "Boutique pieces that feel thoughtful, elegant, and easy to present.",
-    product: productsByCode["WNA-1"] || featuredProducts[4]
+    product: productsByCode["TX-3"] || fabricProducts[3]
   }
 ];
 const liveShoppingPoints = [
@@ -126,7 +129,8 @@ const faqs = [
     <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
         <p class="eyebrow">Featured Styles</p>
-        <h2 class="mt-3 font-display text-4xl font-semibold text-cacao">Browse by item code</h2>
+        <h2 class="mt-3 font-display text-4xl font-semibold text-cacao">Leather and fabric collections</h2>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-umber">Explore the AFS leather collection alongside our Chinese-inspired fabric bags.</p>
       </div>
       <a class="btn-secondary" href="/catalog">View Full Catalog</a>
     </div>

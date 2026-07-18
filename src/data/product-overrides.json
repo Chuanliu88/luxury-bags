@@ -434,5 +434,165 @@
       "Minor color differences may occur due to lighting and screen display."
     ],
     "needsReview": true
+  },
+  "AFS-1": {
+    "title": "Cat Artwork Leather Backpack",
+    "shortTitle": "Cat Leather Backpack",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Backpack", "Cat Artwork"],
+    "description": "A warm brown leather backpack with a hand-painted cat motif, multiple exterior pockets, and a practical everyday shape.",
+    "specs": { "Material": "Leather", "Carrying Style": "Backpack" }
+  },
+  "AFS-2": {
+    "title": "Embossed Leather Top Handle Bag",
+    "shortTitle": "Embossed Top Handle Bag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Top Handle", "Embossed"],
+    "description": "A warm brown leather handbag with an embossed decorative flap, structured top handle, and detachable shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-3": {
+    "title": "Mandala Embossed Leather Tote",
+    "shortTitle": "Mandala Leather Tote",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Tote", "Embossed"],
+    "description": "A structured brown leather tote featuring a circular embossed motif, rounded handles, and a detachable shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder" }
+  },
+  "AFS-4": {
+    "title": "Deer Embossed Leather Wallet",
+    "shortTitle": "Deer Leather Wallet",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Wallet", "Deer Motif"],
+    "description": "A zip-around leather wallet with a colorful embossed deer and floral scene plus a convenient wrist strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Wristlet / Handheld" }
+  },
+  "AFS-5": {
+    "title": "Classic Leather Crossbody Satchel",
+    "shortTitle": "Leather Crossbody Satchel",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Satchel", "Crossbody"],
+    "description": "A classic brown leather satchel with an envelope flap, top handle, turn-lock closure, and shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-6": {
+    "title": "Soft Leather Everyday Tote",
+    "shortTitle": "Soft Leather Tote",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Tote", "Everyday"],
+    "description": "A soft dark-brown leather tote with rounded handles and a detachable strap for practical everyday carrying.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder" }
+  },
+  "AFS-7": {
+    "title": "Black Convertible Leather Backpack",
+    "shortTitle": "Black Leather Backpack",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Backpack", "Black"],
+    "description": "A sleek black leather backpack with a clean flap-front shape and versatile straps for everyday use.",
+    "specs": { "Material": "Leather", "Carrying Style": "Backpack / Shoulder" }
+  },
+  "AFS-8": {
+    "title": "Bird and Leaves Embossed Leather Wallet",
+    "shortTitle": "Bird Leather Wallet",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Wallet", "Bird Motif"],
+    "description": "A zip-around leather wallet decorated with an embossed bird and leafy branch design in rich natural colors.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld" }
+  },
+  "AFS-9": {
+    "title": "Multicolor Woven Leather Wallet",
+    "shortTitle": "Woven Leather Wallet",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Wallet", "Woven"],
+    "description": "A zip-around leather wallet with a colorful woven surface and a compact rectangular profile.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld" }
+  },
+  "AFS-10": {
+    "title": "Deer Embossed Leather Wallet",
+    "shortTitle": "Deer Leather Wallet",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Wallet", "Deer Motif"],
+    "description": "A long leather wallet featuring an embossed deer and blossom landscape in warm vintage-inspired tones.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld" }
+  },
+  "AFS-11": {
+    "title": "Burgundy Leather Doctor Bag",
+    "shortTitle": "Burgundy Doctor Bag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Doctor Bag", "Burgundy"],
+    "description": "A burgundy leather doctor bag with a rounded frame shape, embossed accent panels, top handle, and shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-12": {
+    "title": "Floral Embossed Leather Top Handle Bag",
+    "shortTitle": "Floral Top Handle Bag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Top Handle", "Floral"],
+    "description": "A structured brown leather handbag with dark floral embossing, a rounded top handle, and detachable strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-13": {
+    "title": "Floral Embossed Leather Handbag",
+    "shortTitle": "Floral Leather Handbag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Handbag", "Floral"],
+    "description": "A richly embossed leather handbag with floral artwork, a structured silhouette, top handle, and shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-14": {
+    "title": "Peony Embossed Leather Tote",
+    "shortTitle": "Peony Leather Tote",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Tote", "Peony"],
+    "description": "A warm brown leather tote with a large colorful peony motif, rounded handles, and a detachable shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder" }
+  },
+  "AFS-15": {
+    "title": "Mandala Embossed Leather Handbag",
+    "shortTitle": "Mandala Leather Handbag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Handbag", "Embossed"],
+    "description": "A rounded leather handbag with an ornate circular embossed motif, top handle, and adjustable shoulder strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-16": {
+    "title": "Girl Motif Leather Backpack",
+    "shortTitle": "Girl Motif Backpack",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Backpack", "Embossed"],
+    "description": "A dark-brown leather backpack with a subtle embossed girl motif and multiple zippered compartments.",
+    "specs": { "Material": "Leather", "Carrying Style": "Backpack" }
+  },
+  "AFS-17": {
+    "title": "Floral Embossed Leather Wallet",
+    "shortTitle": "Floral Leather Wallet",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Wallet", "Floral"],
+    "description": "A long zip-around leather wallet with colorful embossed blossoms and a detachable wrist strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Wristlet / Handheld" }
+  },
+  "AFS-18": {
+    "title": "Burgundy Mandala Leather Handbag",
+    "shortTitle": "Burgundy Mandala Bag",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Handbag", "Burgundy"],
+    "description": "A compact burgundy leather handbag featuring a circular embossed motif, top handle, and detachable strap.",
+    "specs": { "Material": "Leather", "Carrying Style": "Handheld / Shoulder / Crossbody" }
+  },
+  "AFS-19": {
+    "title": "Multicolor Leather Everyday Backpack",
+    "shortTitle": "Multicolor Leather Backpack",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Backpack", "Multicolor"],
+    "description": "A compact multicolor leather backpack with several zippered compartments and a practical everyday layout.",
+    "specs": { "Material": "Leather", "Carrying Style": "Backpack" }
+  },
+  "AFS-20": {
+    "title": "Vintage Leather Utility Backpack",
+    "shortTitle": "Leather Utility Backpack",
+    "category": "Leather Bags",
+    "styleTags": ["Leather", "Backpack", "Vintage"],
+    "description": "A roomy vintage-inspired leather backpack with a drawstring opening, flap closure, and multiple exterior pockets.",
+    "specs": { "Material": "Leather", "Carrying Style": "Backpack" }
   }
 }
