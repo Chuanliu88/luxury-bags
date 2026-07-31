@@ -12,5 +12,5 @@ Important URLs:
 
 Customers browse styles by item code, then contact the seller to confirm stock, shipping cost, and PayPal invoice details before payment.
 
-Contact: hello@example.com
+Contact: 1243496535@qq.com
 Sitemap: https://example.com/sitemap-index.xml
