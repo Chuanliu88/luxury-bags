@@ -84,7 +84,6 @@ Fields:
 
 - `whatsappNumber`
 - `email`
-- `instagram`
 - `siteName`
 - `siteDescription`
 
